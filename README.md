@@ -1,19 +1,27 @@
-# Spring-boot-insurance-management-platform
-Here I'm uploading insurance management project this is real time project which is based on policy.
+# 🛡️ Insurance Management Platform
 
-Project Name: Insurance Management Platform
+A RESTful backend application built with **Java 17**, **Spring Boot 3**, **Spring Data JPA (Hibernate)**, and **MySQL** to manage insurance policies, clients, and claims efficiently.
 
-Language Used: Core-Java, Jdbc, Spring-Data-Jpa, Sql, with spring boot framework.
-Database:MySQL with mysql-workbench-application
-Teasting-Tool: Post-Man-API
-IDE-Tool:STS(spring-tool-suite)
-Repository:Github
+---
 
-Description:In this project I have created three classes as mentioned Claim,Client,InsurancePolicy.
-There is a mapping between (InsurancePolicy to client) and (InsurancePolicy to claim)
+## 🚀 Tech Stack
 
-I have created all the controller for those three classes now you can find the controller url below.
+* **Backend:** Java 17, Spring Boot 3.1.2, Spring Web, Spring Data JPA (Hibernate)
+* **Database:** MySQL 8
+* **Build Tool:** Apache Maven
+* **Testing & Utilities:** Postman, Lombok, Spring Boot DevTools
 
+---
 
-For Client First You have to run your spring boot application right click on your project and click on runspringboot application once the server started then open postman api and paste this 
-url and change the port according to your server running port.
+## 🏗️ Project Architecture
+
+The application follows a clean layered architecture:
+
+```text
+com.lic.Springbootinsurancemanagementplatform
+├── controller   # REST API endpoints (InsurancePolicy, Client, Claim)
+├── service      # Business logic & response structuring
+├── dao          # Data access operations
+├── repository   # Spring Data JPA repositories
+├── dto          # JPA Entities & standardized ResponseStructure wrapper
+└── exception    # Custom exceptions & global @RestControllerAdvice handler
